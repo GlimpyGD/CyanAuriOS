@@ -1,0 +1,11 @@
+{
+  "name": "CyAuriOS Cyan Core",
+  "colors": {
+    "primary": "#00CFE8",
+    "secondary": "#087EA4",
+    "accent": "#72F2FF",
+    "background": "#06121C",
+    "surface": "#102B3A",
+    "text": "#E8FBFF"
+  }
+}

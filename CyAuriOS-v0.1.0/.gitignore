@@ -1,0 +1,32 @@
+# Android / Gradle
+.gradle/
+build/
+out/
+.cache/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+
+# Android Studio / IDE
+.idea/
+*.iml
+local.properties
+.externalNativeBuild/
+.cxx/
+
+# AOSP build outputs
+out/
+*.img
+*.zip
+*.target_files*.zip
+*.ota.zip
+*.img
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
