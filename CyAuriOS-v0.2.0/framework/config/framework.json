@@ -1,0 +1,10 @@
+{
+  "framework": "CyAuriOS Framework",
+  "version": "0.2.0",
+  "theme": "Cyan Glass",
+  "design": {
+    "rounded_panels": true,
+    "glossy_highlights": true,
+    "adaptive_layout": true
+  }
+}
