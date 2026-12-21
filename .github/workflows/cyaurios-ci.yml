@@ -1,0 +1,36 @@
+name: CyAuriOS CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'CyAuriOS-v0.3.0/**'
+      - '.github/workflows/**'
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate CyAuriOS
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Validate v0.3.0
+        run: python CyAuriOS-v0.3.0/scripts/validate.py
+
+      - name: Validate JSON
+        run: python -m json.tool CyAuriOS-v0.3.0/configs/platform.json
+
+      - name: Check Python syntax
+        run: python -m py_compile CyAuriOS-v0.3.0/scripts/validate.py

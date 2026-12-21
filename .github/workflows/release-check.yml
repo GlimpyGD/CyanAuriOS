@@ -1,0 +1,27 @@
+name: CyAuriOS Release Check
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout release tag
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Verify v0.3.0
+        if: github.event.release.tag_name == 'v0.3.0'
+        run: python CyAuriOS-v0.3.0/scripts/validate.py

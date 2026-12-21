@@ -1,0 +1,16 @@
+{
+  "project": "CyanAuriOS",
+  "version": "0.3.0",
+  "platform": {
+    "name": "Android Open Source Project",
+    "android_version": "13",
+    "api_level": 33
+  },
+  "architecture_targets": [
+    "arm64"
+  ],
+  "development": {
+    "experimental": true,
+    "full_rom_build_available": false
+  }
+}
